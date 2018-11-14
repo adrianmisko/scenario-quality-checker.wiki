@@ -1,0 +1,1 @@
+[Documentation](https://adrianmisko.github.io/scenario-quality-checker/overview-summary.html)
